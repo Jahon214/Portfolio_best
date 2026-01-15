@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/dist/tabler-icons.min.css" />
+  <link rel="stylesheet" href="css/main.css">
+  <link href='https://cdn.boxicons.com/3.0.7/fonts/basic/boxicons.min.css' rel='stylesheet'>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <!-- Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Roboto+Slab:wght@100..900&family=Rubik+Beastly&family=Rubik+Vinyl&family=Rubik+Wet+Paint&family=Space+Grotesk:wght@300..700&display=swap"
+    rel="stylesheet">
+</head>
+
+<body class="bg-[#11071F] font-['Lato',sans-serif]">
+  <!-- Topbar -->
+  <div
+    class="flex  justify-between items-center px-[5%] md:px-[10%] py-4 md:py-7 z-100 sticky inset-0 bg-[#11071F]/50 backdrop-blur-3xl shadow-md shadow-[#776bfd]">
+    <button id="btn" class="md:hidden">
+      <i class="ti ti-menu-2 text-2xl text-white"></i>
+    </button>
+
+    <div>
+      <span class="text-xl md:text-2xl text-red-600 absolute left-1/2 bottom-4 -translate-x-1/2
+           md:static md:translate-x-0 font-bold uppercase">Portfolio</span>
+    </div>
+    <div class="hidden md:flex gap-15 text-[#959595] font-medium text-xl">
+      <a class="text-red-600" href="#">Home</a>
+      <a class="hover:text-red-600 duration-300" href="#">Services</a>
+      <a class="hover:text-red-600 duration-300" href="#">About me</a>
+      <a class="hover:text-red-600 duration-300" href="#">Portfolio</a>
+      <a class="hover:text-red-600 duration-300" href="#">Contact me</a>
+    </div>
+    <div>
+      <a class="bg-red-500 hover:bg-red-600 px-4 py-2 md:px-10 md:py-3 duration-300 text-[#FFFFFF] rounded-lg"
+        href="https://t.me/Lion_214" target="_blank">Contact</a>
+    </div>
+  </div>
+  <!-- /Topbar -->
+
+  <!-- Header -->
+  <!-- Mobil Responsive -->
+  <div id="box" class="flex md:hidden mt-10 flex-col gap-8 pl-6 z-80 fixed top-0 left-0 w-1/2 bg-[#11071F]/50 backdrop-blur-lg shadow-md shadow-[#776bfd] h-screen text-[#959595] font-bold text-base duration-300 -translate-x-full">
+    <a class="text-red-600 pt-14" href="#">Home</a>
+    <a class="hover:text-red-600 duration-300" href="#">Services</a>
+    <a class="hover:text-red-600 duration-300" href="#">About me</a>
+    <a class="hover:text-red-600 duration-300" href="#">Portfolio</a>
+    <a class="hover:text-red-600 duration-300" href="#">Contact me</a>
+  </div>
+
+  <!-- Desctop -->
+  <div class="text-white w-full md:flex px-[5%] md:px-[10%] mt-5 justify-between gap-4 h-[90vh] items-center">
+    <div class="w-full md:w-1/2 mt-10">
+      <h3 class="font-semibold md:font-medium md:text-start text-center text-lg md:text-2xl text-[#707070]">Hi I am</h3>
+      <h2 class="text-[#959595] text-center md:text-start text-2xl md:text-3xl font-bold md:font-semibold pt-2">
+        Jakhongir Narzullayev</h2>
+      <h1 class="font-bold text-5xl text-center md:text-start md:text-5xl text-[#776bfd] py-6">Fullstack developer</h1>
+      <div class="justify-center md:justify-start md:mb-15 mb-10 flex gap-4">
+        <a href="https://www.instagram.com/_jahon_03"><i class="ti ti-brand-instagram rounded-full text-[#959595] text-xl bg-transparent p-2 border-2
+           hover:bg-red-600 hover:text-[#11071F] duration-300"></i></a>
+        <a href="https://t.me/Lion_214"><i class="ti ti-brand-telegram rounded-full text-[#959595] text-xl bg-transparent p-2 border-2
+           hover:bg-red-600 hover:text-[#11071F] duration-300">
+          </i></a>
+        <a href="https://github.com/Jahon214"><i class="ti ti-brand-github rounded-full text-[#959595] text-xl bg-transparent p-2 border-2
+           hover:bg-red-600 hover:text-[#11071F] duration-300"></i>
+        </a>
+        <a href="#"><i class="ti ti-brand-facebook rounded-full text-[#959595] text-xl bg-transparent p-2 border-2 hover:bg-red-600
+          hover:text-[#11071F] duration-300"></i></a>
+      </div>
+      <div class="flex md:gap-4 mb-20 gap-5 md:justify-start justify-center">
+        <a class="bg-red-500 hover:bg-red-600 px-4 py-2 md:px-10 md:py-3 duration-300 text-[#FFFFFF] rounded-lg"
+          href="https://t.me/Lion_214" target="_blank">Contact</a>
+        <a href="#"
+          class="bg-transparent border-2 md:px-10 md:py-3 px-4 py-2 rounded-lg hover:bg-[#190633] duration-300">Download
+          CV</a>
+      </div>
+      <div class="flex justify-center items-center gap-10 bg-[#190633] px-3 py-3 w-full md:w-110 rounded">
+        <p class="md:text-lg text-base font-medium text-[#959595] flex-1 border-r border-gray-600 py-2">
+          <span class="block text-red-600 md:text-2xl text-xl font-extrabold md:font-semibold">5+</span>
+          Experiences
+        </p>
+        <p class="md:text-lg text-base font-medium text-[#959595] flex-1 border-r border-gray-600 py-2">
+          <span class="block text-red-600 md:text-2xl text-xl font-extrabold md:font-semibold">20+</span>
+          Project done
+        </p>
+        <p class="md:text-lg text-base font-medium text-[#959595]">
+          <span class="block text-red-600 md:text-2xl text-xl font-extrabold md:font-semibold">80+</span>
+          Happy Clients
+        </p>
+      </div>
+    </div>
+    <div class="md:w-1/2 w-full md:mt-30 mt-30 flex md:justify-end justify-center">
+      <div
+        class=" bg-[#190633] hover:shadow-md shadow-[#776bfd] duration-300 rounded-full md:w-[550px] w-[450px] h-[450px] md:h-[550px]">
+        <img class="md:w-[470px] w-[370px] h-[570px] md:h-[670px] rounded-[244px] ml-10 z-50 relative bottom-29"
+          src="images/img.png" alt="">
+      </div>
+    </div>
+  </div>
+  <!-- /Header -->
+
+  <!-- Services -->
+  <div class="md:mt-32 mt-[500px] px-[5%] md:px-[10%]">
+    <div>
+      <h2 class="md:text-4xl text-2xl font-bold md:font-semibold text-[#959595] text-center">Services</h2>
+      <p class="text-center pt-5 text-[#707070] text-xl font-medium hidden md:block">Lorem ipsum dolor sit amet
+        consectetur. Imperdiet
+        convallis blandit felis ligula aliquam</p>
+      <p class="text-center pt-5 text-[#707070] text-base font-medium block md:hidden">Lorem ipsum dolor sit amet
+        consectetur.</p>
+    </div>
+    <div class="md:pt-20 pt-10 grid md:grid-cols-3 grid-cols-2 md:gap-8 gap-6">
+      <div class="bg-[#190633] rounded-4xl hover:shadow-md shadow-[#776bfd] duration-300 text-center p-8">
+        <i class='bx  bx-community text-red-700 md:text-7xl text-5xl'></i>
+        <h3 class="font-bold md:text-2xl text-base text-red-700">App Design</h3>
+        <p class="text-xl text-[#707070] pt-8 hidden md:block">Lorem ipsum dolor sit amet . Imperdiet Lorem ipsum dolor
+          sit amet
+          consectetur</p>
+        <p class="text-base text-[#707070] pt-8 block md:hidden">Lorem ipsum dolor sit amet consectetur.</p>
+      </div>
+      <div class="bg-[#190633] rounded-4xl hover:shadow-md shadow-[#776bfd] duration-300 text-center p-8">
+        <i class='bx  bx-community text-red-700 md:text-7xl text-5xl'></i>
+        <h3 class="font-bold md:text-2xl text-base text-red-700">App Design</h3>
+        <p class="text-xl text-[#707070] pt-8 hidden md:block">Lorem ipsum dolor sit amet . Imperdiet Lorem ipsum dolor
+          sit amet
+          consectetur</p>
+        <p class="text-base text-[#707070] pt-8 block md:hidden">Lorem ipsum dolor sit amet consectetur.</p>
+
+      </div>
+      <div class="bg-[#190633] rounded-4xl hover:shadow-md shadow-[#776bfd] duration-300 text-center p-8">
+        <i class='bx  bx-community text-red-700 md:text-7xl text-5xl'></i>
+        <h3 class="font-bold md:text-2xl text-base text-red-700">App Design</h3>
+        <p class="text-xl text-[#707070] pt-8 hidden md:block">Lorem ipsum dolor sit amet . Imperdiet Lorem ipsum dolor
+          sit amet
+          consectetur</p>
+        <p class="text-base text-[#707070] pt-8 block md:hidden">Lorem ipsum dolor sit amet consectetur.</p>
+
+      </div>
+      <div class="bg-[#190633] rounded-4xl hover:shadow-md shadow-[#776bfd] duration-300 text-center p-8">
+        <i class='bx  bx-community text-red-700 md:text-7xl text-5xl'></i>
+        <h3 class="font-bold md:text-2xl text-base text-red-700">App Design</h3>
+        <p class="text-xl text-[#707070] pt-8 hidden md:block">Lorem ipsum dolor sit amet . Imperdiet Lorem ipsum dolor
+          sit amet
+          consectetur</p>
+        <p class="text-base text-[#707070] pt-8 block md:hidden">Lorem ipsum dolor sit amet consectetur.</p>
+      </div>
+      <div class="bg-[#190633] rounded-4xl hover:shadow-md shadow-[#776bfd] duration-300 text-center p-8">
+        <i class='bx  bx-community text-red-700 md:text-7xl text-5xl'></i>
+        <h3 class="font-bold md:text-2xl text-base text-red-700">App Design</h3>
+        <p class="text-xl text-[#707070] pt-8 hidden md:block">Lorem ipsum dolor sit amet . Imperdiet Lorem ipsum dolor
+          sit amet
+          consectetur</p>
+        <p class="text-base text-[#707070] pt-8 block md:hidden">Lorem ipsum dolor sit amet consectetur.</p>
+      </div>
+      <div class="bg-[#190633] rounded-4xl hover:shadow-md shadow-[#776bfd] duration-300 text-center p-8">
+        <i class='bx  bx-community text-red-700 md:text-7xl text-5xl'></i>
+        <h3 class="font-bold md:text-2xl text-base text-red-700">App Design</h3>
+        <p class="text-xl text-[#707070] pt-8 hidden md:block">Lorem ipsum dolor sit amet . Imperdiet Lorem ipsum dolor
+          sit amet
+          consectetur</p>
+        <p class="text-base text-[#707070] pt-8 block md:hidden">Lorem ipsum dolor sit amet consectetur.</p>
+      </div>
+    </div>
+  </div>
+  <!-- /Services -->
+
+  <!-- About me -->
+  <div class="md:mt-32 mt-10 px-[5%] md:px-[10%]">
+    <h2 class="md:text-4xl text-2xl font-bold md:font-semibold text-[#959595] text-center">About Me</h2>
+    <p class="text-center pt-5 text-[#707070] text-xl font-medium hidden md:block">User Interface and User Experience
+      and Also video editing</p>
+    <p class="text-center pt-5 text-[#707070] text-base font-medium block md:hidden">Lorem ipsum dolor sit amet
+      consectetur adipisicing.</p>
+    <div class="mt-30 md:flex md:justify-between">
+      <div class="md:w-1/2 w-full mb-10 flex justify-center md:justify-start">
+        <div class=" bg-[#190633] hover:shadow-md shadow-[#776bfd] duration-300 rounded-tl-full rounded-tr-full rounded-bl-2xl rounded-br-2xl
+          md:w-[450px] md:h-[550px] w-[370px] h-[470px]">
+          <img class="md:w-[470px] w-[370px] h-[570px] md:h-[670px] z-50 relative md:bottom-30 bottom-25"
+            src="images/img.png" alt="">
+        </div>
+      </div>
+      <div class="md:w-1/2 w-full">
+        <p class="font-semibold text-xl text-[#959595] text-justify leading-relaxed tracking-wide hidden md:block">I am
+          Jakhongir Narzullayev, a
+          passionate and dedicated Fullstack
+          Developer with over 2 years of experience navigating the vast world of
+          programming. From the very beginning of my journey in technology, I have been driven by curiosity, creativity,
+          and a relentless desire to build
+          and innovate. Over the years, I have mastered a wide range of frontend and backend technologies, including
+          HTML, CSS, Bootstrap, Tailwind CSS,
+          JavaScript, Python, and Django. I have applied these skills to design, develop, and deliver numerous projects,
+          each one a testament to my
+          commitment to quality, functionality, and elegant solutions. In everything I do, my goal is to innovate,
+          inspire, and leave a lasting mark. </p>
+        <p class="block md:hidden font-normal text-base  text-justify text-[#959595] leading-relaxed tracking-wide">I am
+          Jakhongir Narzullayev, a
+          passionate and dedicated Fullstack
+          Developer with over 2 years of experience navigating the vast world of
+          programming. From the very beginning of my journey in technology, I have been driven by curiosity, creativity,
+          and a relentless desire to build
+          and innovate. Over the years, I have mastered a wide range of frontend and backend technologies, including
+          HTML, CSS, Bootstrap, Tailwind CSS,
+          JavaScript, Python, and Django.</p>
+        <button class=" items-center gap-2
+         px-4 py-2 md:px-10 md:py-3 block mx-auto
+         mt-5 md:mt-12
+         rounded-lg bg-red-500 hover:bg-red-600
+         text-white font-medium text-base
+         duration-300">
+          <i class='bx bx-arrow-to-bottom text-xl relative top-1'></i>
+          <span>Download CV</span>
+        </button>
+
+      </div>
+    </div>
+  </div>
+  <!-- /About me -->
+
+  <!-- Portfolio -->
+  <div class="md:mt-32 mt-10 px-[15%] md:px-[10%]">
+    <h2 class="md:text-4xl md:font-semibold text-2xl font-bold text-[#959595] text-center">Portfolio</h2>
+    <div class="mt-10 flex gap-6 justify-center items-center mb-18 flex-wrap">
+      <button
+        class="bg-red-500 md:px-10 md:py-3.5 px-5 py-2.5 font-semibold text-base duration-300 text-[#FFFFFF] rounded-lg">All</button>
+      <button class="bg-[#444444] hover:bg-red-500 hover:text-[#FFFFFF] md:px-10 md:py-3.5 px-5 py-2.5 font-semibold text-base duration-300 text-[#c6c4c4]
+        rounded-lg">Css</button>
+      <button class="bg-[#444444] hover:bg-red-500 hover:text-[#FFFFFF] md:px-10 md:py-3.5 px-5 py-2.5 font-semibold text-base duration-300 text-[#c6c4c4]
+        rounded-lg">Tailwind</button>
+      <button class="bg-[#444444] hover:bg-red-500 hover:text-[#FFFFFF] md:px-10 md:py-3.5 px-5 py-2.5 font-semibold text-base duration-300 text-[#c6c4c4]
+          rounded-lg">React</button>
+      <button class="bg-[#444444] hover:bg-red-500 hover:text-[#FFFFFF] md:px-10 md:py-3.5 px-5 py-2.5 font-semibold text-base duration-300 text-[#c6c4c4]
+        rounded-lg">JavaScript</button>
+    </div>
+    <div class="grid md:grid-cols-3 grid-cols-2 gap-6">
+      <div class="hover:shadow-lg md:w-96 w-48 shadow-red-600 duration-300 rounded-2xl">
+        <img class="object-contain md:w-96 w-48 rounded-t-2xl" src="images/6.png" alt="">
+        <div class="flex justify-between px-4 py-3 md:w-96 w-48 bg-[#190633] rounded-b-2xl">
+          <p class="text-[#776bfd] md:text-base md:font-semibold text-sm font-bold">Organic</p>
+          <a href="#"
+            class="text-[#959595] md:text-base md:font-semibold text-sm font-bold hover:text-red-500 duration-300">JavaScript</a>
+        </div>
+      </div>
+      <div class="hover:shadow-lg md:w-96 w-48 rounded-2xl shadow-red-600 duration-300">
+        <img class="object-contain md:w-96 w-48 rounded-t-2xl" src="images/1.png" alt="">
+        <div class="flex justify-between px-4 py-3 md:w-96 w-48 bg-[#190633] rounded-b-2xl">
+          <p class="text-[#776bfd] md:text-base md:font-semibold text-sm font-bold">Breed</p>
+          <a href="#"
+            class="text-[#959595] md:text-base md:font-semibold text-sm font-bold hover:text-red-500 duration-300">Tailwind</a>
+        </div>
+      </div>
+      <div class="hover:shadow-lg md:w-96 w-48 rounded-2xl shadow-red-600 duration-300">
+        <img class="object-contain md:w-96 w-48 rounded-t-2xl" src="images/2.png" alt="">
+        <div class="flex justify-between px-4 py-3 md:w-96 w-48 bg-[#190633] rounded-b-2xl">
+          <p class="text-[#776bfd] md:text-base md:font-semibold text-sm font-bold">Laundry</p>
+          <a href="#"
+            class="text-[#959595] md:text-base md:font-semibold text-sm font-bold hover:text-red-500 duration-300">Css</a>
+        </div>
+      </div>
+      <div class="hover:shadow-lg md:w-96 w-48 rounded-2xl shadow-red-600 duration-300">
+        <img class="object-contain md:w-96 w-48 rounded-t-2xl" src="images/3.jpg" alt="">
+        <div class="flex justify-between px-4 py-3 md:w-96 w-48 bg-[#190633] rounded-b-2xl">
+          <p class="text-[#776bfd] md:text-base md:font-semibold text-sm font-bold">Tasty</p>
+          <a href="#"
+            class="text-[#959595] md:text-base md:font-semibold text-sm font-bold hover:text-red-500 duration-300">React</a>
+        </div>
+      </div>
+      <div class="hover:shadow-lg md:w-96 w-48 rounded-2xl shadow-red-600 duration-300">
+        <img class="object-contain md:w-96 w-48 rounded-t-2xl" src="images/4.png" alt="">
+        <div class="flex justify-between px-4 py-3 md:w-96 w-48 bg-[#190633] rounded-b-2xl">
+          <p class="text-[#776bfd] md:text-base md:font-semibold text-sm font-bold">Dotcom</p>
+          <a href="#"
+            class="text-[#959595] md:text-base md:font-semibold text-sm font-bold hover:text-red-500 duration-300">JavaScript</a>
+        </div>
+      </div>
+      <div class="hover:shadow-lg md:w-96 w-48 rounded-2xl shadow-red-600 duration-300">
+        <img class="object-contain md:w-96 w-48 rounded-t-2xl" src="images/5.png" alt="">
+        <div class="flex justify-between px-4 py-3 md:w-96 w-48 bg-[#190633] rounded-b-2xl">
+          <p class="text-[#776bfd] md:text-base md:font-semibold text-sm font-bold">ToyStory</p>
+          <a href="#"
+            class="text-[#959595] md:text-base md:font-semibold text-sm font-bold hover:text-red-500 duration-300">Tailwind</a>
+        </div>
+      </div>
+
+      <div class="hover:shadow-lg w-96 rounded-2xl shadow-red-600 duration-300 hidden md:block">
+        <img class="object-contain w-96 rounded-t-2xl" src="images/travel.jpg" alt="">
+        <div class="flex justify-between px-4 py-3 w-96 bg-[#190633] rounded-b-2xl">
+          <p class="text-[#776bfd] text-base font-semibold">Travel</p>
+          <a href="#" class="text-[#959595] text-base font-semibold hover:text-red-500 duration-300">Css</a>
+        </div>
+      </div>
+      <div class="hover:shadow-lg w-96 rounded-2xl shadow-red-600 duration-300 hidden md:block">
+        <img class="object-contain w-96 rounded-t-2xl" src="images/zeus.jpg" alt="">
+        <div class="flex justify-between px-4 py-3 w-96 bg-[#190633] rounded-b-2xl">
+          <p class="text-[#776bfd] text-base font-semibold">Zeus-UI</p>
+          <a href="#" class="text-[#959595] text-base font-semibold hover:text-red-500 duration-300">JavaScript</a>
+        </div>
+      </div>
+      <div class="hover:shadow-lg w-96 rounded-2xl shadow-red-600 duration-300 hidden md:block">
+        <img class="object-contain w-96 rounded-t-2xl" src="images/port.jpg" alt="">
+        <div class="flex justify-between px-4 py-3 w-96 bg-[#190633] rounded-b-2xl">
+          <p class="text-[#776bfd] text-base font-semibold">Portfolio</p>
+          <a href="#" class="text-[#959595] text-base font-semibold hover:text-red-500 duration-300">React</a>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- /Portfolio -->
+
+  <!-- Contact -->
+  <div class="mt-10 md:mt-32 px-[10%] md:px-[20%]">
+
+    <h2 class="text-2xl md:text-4xl font-bold md:font-semibold text-[#959595] text-center">
+      Contact me
+    </h2>
+
+    <p class="text-center pt-5 text-[#707070] text-base md:text-xl font-medium">
+      Cultivating Connections: Reach Out and Connect with Me
+    </p>
+
+    <form class="mt-12 grid grid-cols-1 md:grid-cols-2 gap-5">
+
+      <input class="bg-[#444444] font-medium md:font-semibold text-base text-[#c6c4c4]
+             pl-6 rounded-md w-full
+             md:pr-[58px] py-3.5" type="text" placeholder="Name">
+
+      <input class="bg-[#444444] font-medium md:font-semibold text-base text-[#c6c4c4]
+             pl-6 rounded-md w-full
+             md:pr-[58px] py-3.5" type="email" placeholder="Email">
+
+      <input class="bg-[#444444] font-medium md:font-semibold text-base text-[#c6c4c4]
+             pl-6 rounded-md w-full
+             md:pr-[58px] py-3.5" type="text" placeholder="Phone Number">
+
+      <input class="bg-[#444444] font-medium md:font-semibold text-base text-[#c6c4c4]
+             pl-6 rounded-md w-full
+             md:pr-[58px] py-3.5" type="text" placeholder="Timeline">
+
+    </form>
+
+    <div class="w-full mt-5">
+      <textarea class="bg-[#444444] font-semibold text-base w-full text-[#c6c4c4]
+             p-3.5 pl-6 rounded-md h-32" placeholder="Project Details..." name="project" id="project"></textarea>
+    </div>
+
+    <!-- BUTTON -->
+    <div class="w-full mt-4">
+      <button type="submit" class="bg-red-500 w-full text-xl font-semibold rounded-md text-white
+             py-2 border-2 hover:bg-red-600 duration-300">
+        Send
+      </button>
+    </div>
+
+  </div>
+  <!-- /Contact -->
+
+  <!-- Footer -->
+  <footer class="mt-24 bg-[#190633] px-[5%] md:px-[10%]">
+    <div class="text-center md:py-10 py-8">
+      <span class="text-xl md:text-2xl text-red-600 font-bold uppercase">Portfolio</span>
+    </div>
+    <div
+      class="flex md:gap-15 gap-8 text-[#959595] font-medium md:text-xl text-base justify-center items-center flex-wrap pl-8">
+      <a class="hover:text-red-600 duration-300" href="#">Home</a>
+      <a class="hover:text-red-600 duration-300" href="#">Services</a>
+      <a class="hover:text-red-600 duration-300" href="#">About me</a>
+      <a class="hover:text-red-600 duration-300" href="#">Portfolio</a>
+      <a class="hover:text-red-600 duration-300" href="#">Contact me</a>
+    </div>
+    <div class="flex gap-4 py-10 justify-center items-center">
+      <a href="https://www.instagram.com/_jahon_03"><i class="ti ti-brand-instagram rounded-full text-[#959595] text-xl bg-transparent p-2 border-2
+           hover:bg-red-600 hover:text-[#11071F] duration-300"></i></a>
+      <a href="https://t.me/Lion_214"><i class="ti ti-brand-telegram rounded-full text-[#959595] text-xl bg-transparent p-2 border-2
+           hover:bg-red-600 hover:text-[#11071F] duration-300">
+        </i></a>
+      <a href="https://github.com/Jahon214"><i class="ti ti-brand-github rounded-full text-[#959595] text-xl bg-transparent p-2 border-2
+           hover:bg-red-600 hover:text-[#11071F] duration-300"></i>
+      </a>
+      <a href="#"><i class="ti ti-brand-facebook rounded-full text-[#959595] text-xl bg-transparent p-2 border-2 hover:bg-red-600
+          hover:text-[#11071F] duration-300"></i></a>
+    </div>
+    <div class="md:flex justify-center items-center gap-8">
+      <div class="md:text-xl text-base  md:font-semibold text-center font-bold text-[#959595]">
+        <i class="ti ti-mail md:text-3xl text-2xl relative top-1"></i>
+        <span>jahongirnarzullayev@gmail.com</span>
+      </div>
+      <div class="md:text-xl text-base md:font-semibold text-center  font-bold text-[#959595]">
+        <i class="ti ti-phone md:text-3xl text-2xl relative top-1"></i>
+        <span>+90 687 77 59</span>
+      </div>
+    </div>
+    <div class="pt-10 pb-6 md:px-[25%] ">
+      <span class="text-base font-semibold pt-2 text-[#959595] flex justify-center border-t-2 border-red-600">Designed
+        by @Jakhongir.Narzullayev Fullstack developer</span>
+    </div>
+  </footer>
+  <!-- /Footer -->
+
+
+
+<!-- JavaScript -->
+ <script src="app.js"></script>
+</body>
+
+</html>
