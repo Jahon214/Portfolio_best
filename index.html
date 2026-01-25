@@ -45,7 +45,8 @@
 
   <!-- Header -->
   <!-- Mobil Responsive -->
-  <div id="box" class="flex md:hidden mt-10 flex-col gap-8 pl-6 z-80 fixed top-0 left-0 w-1/2 bg-[#11071F]/50 backdrop-blur-lg shadow-md shadow-[#776bfd] h-screen text-[#959595] font-bold text-base duration-300 -translate-x-full">
+  <div id="box"
+    class="flex md:hidden mt-10 flex-col gap-8 pl-6 z-80 fixed top-0 left-0 w-1/2 bg-[#11071F]/50 backdrop-blur-lg shadow-md shadow-[#776bfd] h-screen text-[#959595] font-bold text-base duration-300 -translate-x-full">
     <a class="text-red-600 pt-14" href="#">Home</a>
     <a class="hover:text-red-600 duration-300" href="#">Services</a>
     <a class="hover:text-red-600 duration-300" href="#">About me</a>
@@ -97,7 +98,8 @@
     <div class="md:w-1/2 w-full md:mt-30 mt-16 flex md:justify-end justify-center">
       <div
         class=" bg-[#190633] hover:shadow-md shadow-[#776bfd] duration-300 rounded-full md:w-[550px] md:h-[550px] w-[280px] h-[280px] ">
-        <img class="md:w-[470px] md:h-[670px] w-[250px] h-[330px]  rounded-[244px] md:ml-10 ml-4 z-50 relative bottom-12  md:bottom-29"
+        <img
+          class="md:w-[470px] md:h-[670px] w-[250px] h-[330px]  rounded-[244px] md:ml-10 ml-4 z-50 relative bottom-12  md:bottom-29"
           src="images/img.png" alt="">
       </div>
     </div>
@@ -323,37 +325,33 @@
     <form id="contactForm" class="mt-12 grid grid-cols-1 md:grid-cols-2 gap-5">
 
       <input class="bg-[#444444] font-medium md:font-semibold text-base text-[#c6c4c4]
-             pl-6 rounded-md w-full
-             md:pr-[58px] py-3.5" type="text" placeholder="Name" name="name">
+             pl-6 rounded-md w-full md:pr-[58px] py-3.5" type="text" placeholder="Name" name="name" required>
 
       <input class="bg-[#444444] font-medium md:font-semibold text-base text-[#c6c4c4]
-             pl-6 rounded-md w-full
-             md:pr-[58px] py-3.5" type="email" placeholder="Email" name="email">
+             pl-6 rounded-md w-full md:pr-[58px] py-3.5" type="email" placeholder="Email" name="email" required>
 
       <input class="bg-[#444444] font-medium md:font-semibold text-base text-[#c6c4c4]
-             pl-6 rounded-md w-full
-             md:pr-[58px] py-3.5" type="tel" placeholder="Phone Number" name="phone">
+             pl-6 rounded-md w-full md:pr-[58px] py-3.5" type="tel" placeholder="Phone Number" name="phone" required>
 
       <input class="bg-[#444444] font-medium md:font-semibold text-base text-[#c6c4c4]
-             pl-6 rounded-md w-full
-             md:pr-[58px] py-3.5" type="text" placeholder="Services" name="sevice">
+             pl-6 rounded-md w-full md:pr-[58px] py-3.5" type="text" placeholder="Services" name="service" required>
 
+      <!-- TEXTAREA -->
+      <div class="md:col-span-2 mt-2">
+        <textarea class="bg-[#444444] font-semibold text-base w-full text-[#c6c4c4]
+               p-3.5 pl-6 rounded-md h-32" placeholder="Project Details..." name="message" required></textarea>
+      </div>
+
+      <!-- BUTTON -->
+      <div class="md:col-span-2 mt-4">
+        <button type="submit" class="bg-red-500 w-full text-xl font-semibold rounded-md text-white
+               py-2 border-2 hover:bg-red-600 duration-300">
+          Send
+        </button>
+      </div>
     </form>
-
-    <div class="w-full mt-5">
-      <textarea class="bg-[#444444] font-semibold text-base w-full text-[#c6c4c4]
-             p-3.5 pl-6 rounded-md h-32" placeholder="Project Details..." name="message"
-             id="project"></textarea>
-    </div>
-
-    <!-- BUTTON -->
-    <div class="w-full mt-4">
-      <button type="submit" class="bg-red-500 w-full text-xl font-semibold rounded-md text-white
-             py-2 border-2 hover:bg-red-600 duration-300">
-        Send
-      </button>
-    </div>
-
+  </div>
+  
   </div>
   <!-- /Contact -->
 
@@ -393,7 +391,8 @@
       </div>
     </div>
     <div class="pt-10 pb-6 md:px-[25%] ">
-      <span class="text-[12px] md:text-base font-semibold pt-2 text-[#959595] flex justify-center border-t-2 border-red-600">Designed
+      <span
+        class="text-[12px] md:text-base font-semibold pt-2 text-[#959595] flex justify-center border-t-2 border-red-600">Designed
         by @Jakhongir.Narzullayev Fullstack developer</span>
     </div>
   </footer>
@@ -401,8 +400,8 @@
 
 
 
-<!-- JavaScript -->
- <script src="app.js"></script>
+  <!-- JavaScript -->
+  <script src="app.js"></script>
 </body>
 
 </html>
