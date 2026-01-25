@@ -18,14 +18,15 @@ form.addEventListener('submit', (e) => {
   let formData = new FormData(form)
 
   let text = `
-  📩 *Yangi Contact Xabar*
+  
+📩 *Yangi Contact Xabar*
+👤 *Ism:* ${formData.get('name')}
+📧 *Email:* ${formData.get('email')}
+📞 *Telefon:* ${formData.get('phone')}
+🛠 *Xizmat:* ${formData.get('service')}
+📄 *Loyiha tafsilotlari:*
 
-  👤 *Ism:* ${formData.get('name')}
-  📧 *Email:* ${formData.get('email')}
-  📞 *Telefon:* ${formData.get('phone')}
-  🛠 *Xizmat:* ${formData.get('service')}
-  📄 *Loyiha tafsilotlari:*
-  ${formData.get('message')}
+${formData.get('message')}
   `
 
   sendToTelegram(text)
@@ -43,13 +44,13 @@ let sendToTelegram = (text) => {
       parse_mode: "Markdown",
     })
   })
-  .then((res) => res.json())
-  .then(() => {
-    alert('Xabaringiz yuborildi! ✅')
-    form.reset()
-  })
-  .catch((err) => {
-    alert("Xabar yuborilmadi! ❌")
-    console.error(err);
-  })
+    .then((res) => res.json())
+    .then(() => {
+      alert('Xabaringiz yuborildi! ✅')
+      form.reset()
+    })
+    .catch((err) => {
+      alert("Xabar yuborilmadi! ❌")
+      console.error(err);
+    })
 }
