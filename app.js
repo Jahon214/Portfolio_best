@@ -42,7 +42,7 @@ let sendToTelegram = (text) => {
       chat_id: CHAT_ID,
       text,
       parse_mode: "Markdown",
-    }),
+    })
   })
   .then((res) => res.json())
   .then(() => {
