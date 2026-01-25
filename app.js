@@ -18,14 +18,15 @@ form.addEventListener('submit', (e) => {
   let formData = new FormData(form)
 
   let text = `
-  
+
 📩 *Yangi Contact Xabar*
+
 👤 *Ism:* ${formData.get('name')}
 📧 *Email:* ${formData.get('email')}
 📞 *Telefon:* ${formData.get('phone')}
 🛠 *Xizmat:* ${formData.get('service')}
-📄 *Loyiha tafsilotlari:*
 
+📄 *Loyiha tafsilotlari:*
 ${formData.get('message')}
   `
 
